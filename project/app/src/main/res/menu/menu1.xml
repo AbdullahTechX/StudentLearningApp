@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        app:showAsAction="always"
+        android:title=""
+        android:icon="@drawable/menu_bar"
+        >
+        <menu>
+            <item
+            android:id="@+id/share"
+            android:title="Share"
+            app:showAsAction="never"
+            android:icon="@drawable/share_icon"/>
+
+        <item
+            android:id="@+id/Developer"
+            android:title="Developer's Profile"
+            app:showAsAction="never"
+            android:icon="@drawable/person_icon2"/>
+
+    </menu>
+    </item>
+</menu>
